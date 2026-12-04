@@ -1,0 +1,30 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "gollem_v6_250m_instruct",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "gollem_v6_250m_instruct"
+    },
+    "api": {
+      "base_url": "http://127.0.0.1:2300/v1",
+      "model": "SlayerLab/GoLLeM-v6-250M-Instruct-v1",
+      "mode": "chat",
+      "concurrency": 80,
+      "timeout": 600
+    },
+    "generation": {
+      "max_tokens": 400,
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "top_k": 40,
+      "repetition_penalty": 1.05
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "running",
+      "started": "2026-10-05T08:41:06.968713+00:00"
+    }
+  }
+}

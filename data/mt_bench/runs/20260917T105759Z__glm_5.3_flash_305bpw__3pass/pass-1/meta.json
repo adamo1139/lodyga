@@ -1,0 +1,29 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "glm_5.3_flash_305bpw",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "glm_5.3_flash_305bpw"
+    },
+    "api": {
+      "base_url": "http://192.168.1.26:7654/v1",
+      "model": "",
+      "mode": "chat",
+      "api_key_env": "GLM_API_KEY",
+      "concurrency": 80,
+      "timeout": 3600
+    },
+    "generation": {
+      "max_tokens": 15000,
+      "temperature": 1.0,
+      "top_p": 0.95
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "running",
+      "started": "2026-09-17T10:57:59.832851+00:00"
+    }
+  }
+}

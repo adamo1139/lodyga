@@ -1,0 +1,23 @@
+{
+  "model_id": "nemotron_3.5_lightning",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.357599580712788,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T17:15:59.101338+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T17:15:59.101462+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T17:15:59.101583+00:00"
+    }
+  }
+}

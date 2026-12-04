@@ -1,0 +1,5 @@
+{
+  "model_id": "gollem_v6_250m_instruct",
+  "passes": 3,
+  "kind": "multipass"
+}

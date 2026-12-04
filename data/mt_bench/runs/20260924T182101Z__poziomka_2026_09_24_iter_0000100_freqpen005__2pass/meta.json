@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_2026_09_24_iter_0000100_freqpen005",
+  "passes": 2,
+  "kind": "multipass",
+  "score": 1.4713545947723163,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 2,
+      "finished": "2026-09-24T18:25:10.221402+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 2,
+      "finished": "2026-09-24T18:25:10.224754+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 2,
+      "finished": "2026-09-24T18:25:10.224924+00:00"
+    }
+  }
+}

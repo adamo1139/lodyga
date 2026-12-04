@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_0909_iter_0000400_nothink",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 0.664480477520232,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T15:05:04.861245+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T15:05:04.861416+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T15:05:04.861605+00:00"
+    }
+  }
+}

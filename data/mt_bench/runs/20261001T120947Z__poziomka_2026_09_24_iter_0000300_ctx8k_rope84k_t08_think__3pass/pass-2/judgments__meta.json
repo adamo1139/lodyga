@@ -1,0 +1,37 @@
+{
+  "protocol": "Łodyga 0.1",
+  "judge_model": "openai/gpt-5.6-luna",
+  "answers_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/runs/20261001T120947Z__poziomka_2026_09_24_iter_0000300_ctx8k_rope84k_t08_think__3pass/pass-2/answers.jsonl",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "judge_config_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/configs/config.judge.toml",
+  "judge_config": {
+    "api": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "openai/gpt-5.6-luna",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout": 600,
+      "max_retries": 5,
+      "concurrency": 80
+    },
+    "generation": {
+      "seed": 42,
+      "service_tier": "flex",
+      "reasoning_effort": "none",
+      "max_tokens": 2000
+    }
+  },
+  "sampling": {
+    "seed": 42,
+    "service_tier": "flex",
+    "reasoning_effort": "none",
+    "max_tokens": 2000
+  },
+  "started": 1790856680.5650089,
+  "finished": 1790856695.8193698,
+  "summary": {
+    "scored": 158,
+    "unscored": {
+      "invalid_json": 2
+    }
+  }
+}

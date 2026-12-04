@@ -1,0 +1,23 @@
+{
+  "model_id": "bielik_11b_v3_instruct",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.5277724703447175,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T17:15:41.393718+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T17:15:41.393850+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T17:15:41.393973+00:00"
+    }
+  }
+}

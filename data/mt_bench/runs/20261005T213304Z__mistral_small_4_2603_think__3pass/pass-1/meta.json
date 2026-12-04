@@ -1,0 +1,30 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "mistral_small_4_2603_think",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "mistral_small_4_2603_think"
+    },
+    "api": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "mistralai/mistral-small-2603",
+      "mode": "chat",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 16,
+      "timeout": 300
+    },
+    "generation": {
+      "max_tokens": 40000,
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "reasoning_effort": "high"
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "running",
+      "started": "2026-10-05T21:33:04.365916+00:00"
+    }
+  }
+}

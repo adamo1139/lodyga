@@ -1,0 +1,72 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "poziomka_instruct_2026_09_30_1_ctx16k_think",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "poziomka_instruct_2026_09_30_1_ctx16k_think"
+    },
+    "chat_template": {
+      "enable_thinking": true
+    },
+    "api": {
+      "base_url": "http://192.168.1.26:2300/v1",
+      "model": "/media/nvme_2tb/maked/poziomka_train/poziomka-instruct-2026-09-30-1",
+      "mode": "chat",
+      "concurrency": 80,
+      "timeout": 600
+    },
+    "generation": {
+      "max_tokens": 7800,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "frequency_penalty": 0.05,
+      "stop": [
+        "<|im_end|>"
+      ]
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "started": "2026-09-30T18:03:14.857731+00:00",
+      "questions": 80,
+      "turns": 160,
+      "empty_answers": 12,
+      "failed_requests": 0,
+      "api_mode": "chat",
+      "prefill": null,
+      "system_prompt": null,
+      "finished": "2026-09-30T18:04:50.452982+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "started": "2026-09-30T18:04:50.453843+00:00",
+      "judge_model": "openai/gpt-5.6-luna",
+      "sampling": {
+        "seed": 42,
+        "service_tier": "flex",
+        "reasoning_effort": "none",
+        "max_tokens": 2000
+      },
+      "scored": 159,
+      "unscored": {
+        "invalid_json": 1
+      },
+      "finished": "2026-09-30T18:05:01.580816+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "started": "2026-09-30T18:05:01.581747+00:00",
+      "score": 0.8742138364779874,
+      "ci95": [
+        0.660377358490566,
+        1.1069182389937107
+      ],
+      "scored_turns": 159,
+      "unscored_turns": 1,
+      "finished": "2026-09-30T18:05:02.528108+00:00"
+    }
+  },
+  "score": 0.8742138364779874
+}

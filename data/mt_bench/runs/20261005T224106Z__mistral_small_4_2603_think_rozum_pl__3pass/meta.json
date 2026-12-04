@@ -1,0 +1,23 @@
+{
+  "model_id": "mistral_small_4_2603_think_rozum_pl",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.87667714884696,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T22:53:45.280349+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T22:53:45.280523+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T22:53:45.280691+00:00"
+    }
+  }
+}

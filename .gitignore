@@ -11,10 +11,11 @@
 .env
 
 # Generated results. Every run is archived in its own timestamped directory
-# with the configs that produced it, so results are reproducible rather than
-# version-controlled; the raw judge archives are large and would bloat history.
-# Publish a specific run deliberately with `git add -f` if it needs to ship.
-/data/mt_bench/runs/
+# with the configs that produced it. Answers, judgments and aggregates are
+# versioned so every leaderboard row can be checked against the text behind it.
+# Only the raw judge API archives stay out: they duplicate judgments.jsonl and
+# would double the size of history.
+/data/mt_bench/runs/**/judgments__raw.jsonl
 # Superseded by runs/ — the flat layout used before run directories existed.
 /data/mt_bench/model_answer/
 /data/mt_bench/model_judgment/

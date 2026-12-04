@@ -1,0 +1,23 @@
+{
+  "model_id": "deepseek_v4.1_flash",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 9.293750000000001,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T16:37:56.229221+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T16:37:56.229348+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T16:37:56.229468+00:00"
+    }
+  }
+}

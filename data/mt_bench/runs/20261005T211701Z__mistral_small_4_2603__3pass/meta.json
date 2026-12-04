@@ -1,0 +1,23 @@
+{
+  "model_id": "mistral_small_4_2603",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.4324685534591195,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T21:22:12.114790+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T21:22:12.114917+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-05T21:22:12.115046+00:00"
+    }
+  }
+}

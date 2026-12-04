@@ -1,0 +1,23 @@
+{
+  "model_id": "gpt_oss_20b",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.262945492662475,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T14:12:28.645624+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T14:12:28.645756+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T14:12:28.645882+00:00"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "ling_3.0_flash",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 7.727083333333333,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T20:19:53.201189+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T20:19:53.201315+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-18T20:19:53.201435+00:00"
+    }
+  }
+}

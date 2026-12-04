@@ -1,0 +1,5 @@
+{
+  "model_id": "poziomka_instruct_2026_10_07_sce_ctx16k_think",
+  "passes": 3,
+  "kind": "multipass"
+}

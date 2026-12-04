@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_run5_0212_qnormfix_ctx16k_rope640k_prefill",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 0.6840277777777777,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:50:19.262525+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:50:19.262656+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:50:19.262779+00:00"
+    }
+  }
+}

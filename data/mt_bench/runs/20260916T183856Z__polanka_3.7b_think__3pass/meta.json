@@ -1,0 +1,23 @@
+{
+  "model_id": "polanka_3.7b_think",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 0.9714718809479055,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T19:09:27.022721+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T19:09:27.022852+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T19:09:27.022974+00:00"
+    }
+  }
+}

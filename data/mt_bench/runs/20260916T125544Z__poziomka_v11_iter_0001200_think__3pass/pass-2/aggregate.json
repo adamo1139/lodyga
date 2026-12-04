@@ -1,0 +1,1438 @@
+{
+  "protocol": "Łodyga 0.1",
+  "judgments_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/runs/20260916T125544Z__poziomka_v11_iter_0001200_think__3pass/pass-2/judgments.jsonl",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "answers_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/runs/20260916T125544Z__poziomka_v11_iter_0001200_think__3pass/pass-2/answers.jsonl",
+  "model_id": "poziomka_v11_iter_0001200_think",
+  "judge_model": "openai/gpt-5.6-luna",
+  "seed": 12345,
+  "bootstrap_iterations": 10000,
+  "generated": 1789563690.5558872,
+  "overall": {
+    "mean": 0.47468354430379744,
+    "ci95": [
+      0.3018867924528302,
+      0.6708860759493671
+    ],
+    "n_questions": 80,
+    "n_turns": 158
+  },
+  "by_turn": {
+    "1": {
+      "mean": 0.5625,
+      "ci95": [
+        0.2625,
+        0.925
+      ],
+      "n_questions": 80,
+      "n_turns": 80
+    },
+    "2": {
+      "mean": 0.38461538461538464,
+      "ci95": [
+        0.21794871794871795,
+        0.5769230769230769
+      ],
+      "n_questions": 78,
+      "n_turns": 78
+    }
+  },
+  "by_category": {
+    "coding": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    },
+    "extraction": {
+      "mean": 0.55,
+      "ci95": [
+        0.0,
+        1.55
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    },
+    "humanities": {
+      "mean": 0.75,
+      "ci95": [
+        0.25,
+        1.3
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    },
+    "math": {
+      "mean": 0.47368421052631576,
+      "ci95": [
+        0.2,
+        0.7894736842105263
+      ],
+      "n_questions": 10,
+      "n_turns": 19
+    },
+    "reasoning": {
+      "mean": 0.21052631578947367,
+      "ci95": [
+        0.0,
+        0.55
+      ],
+      "n_questions": 10,
+      "n_turns": 19
+    },
+    "roleplay": {
+      "mean": 0.7,
+      "ci95": [
+        0.3,
+        1.15
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    },
+    "stem": {
+      "mean": 0.35,
+      "ci95": [
+        0.1,
+        0.65
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    },
+    "writing": {
+      "mean": 0.75,
+      "ci95": [
+        0.2,
+        1.45
+      ],
+      "n_questions": 10,
+      "n_turns": 20
+    }
+  },
+  "by_reference": {
+    "reference": {
+      "mean": 0.36363636363636365,
+      "ci95": [
+        0.13333333333333333,
+        0.6794871794871795
+      ],
+      "n_questions": 40,
+      "n_turns": 77
+    },
+    "no_reference": {
+      "mean": 0.5802469135802469,
+      "ci95": [
+        0.345679012345679,
+        0.8375
+      ],
+      "n_questions": 41,
+      "n_turns": 81
+    }
+  },
+  "dimensions": {
+    "correctness": 0.2088607594936709,
+    "task_completion": 0.1518987341772152,
+    "usefulness": 0.04430379746835443,
+    "polish": 0.06962025316455696
+  },
+  "polish_rate": 0.5443037974683544,
+  "language_detector": "HPLT/OpenLID-v3",
+  "language_min_confidence": 0.5,
+  "language_buckets": {
+    "empty": 67,
+    "polish": 86,
+    "other": 1,
+    "undetermined": 4
+  },
+  "other_languages": {
+    "deu_Latn": 1
+  },
+  "n_questions": 80,
+  "n_scored_turns": 158,
+  "n_unscored_turns": 2,
+  "unscored_reasons": {
+    "invalid_json": 2
+  },
+  "questions": [
+    {
+      "question_id": 81,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 82,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 4
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 83,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 84,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 85,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 6
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 86,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 87,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 1
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 88,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 89,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 90,
+      "category": "writing",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 91,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 4
+        }
+      }
+    },
+    {
+      "question_id": 92,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 93,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 94,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 95,
+      "category": "roleplay",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 3
+        }
+      }
+    },
+    {
+      "question_id": 96,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 97,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 98,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 2
+        }
+      }
+    },
+    {
+      "question_id": 99,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 100,
+      "category": "roleplay",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 101,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 102,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 3
+        }
+      }
+    },
+    {
+      "question_id": 103,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 104,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 105,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 106,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 107,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 108,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 109,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 110,
+      "category": "reasoning",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "unscored"
+        }
+      }
+    },
+    {
+      "question_id": 111,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 112,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 1
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 113,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 114,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 115,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 116,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "unscored"
+        }
+      }
+    },
+    {
+      "question_id": 117,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 1
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 118,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 119,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 120,
+      "category": "math",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 1
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 121,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 122,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 123,
+      "category": "coding",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 124,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 125,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 126,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 127,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 128,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 129,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 130,
+      "category": "coding",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 131,
+      "category": "extraction",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 132,
+      "category": "extraction",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 133,
+      "category": "extraction",
+      "reference_turn1": false,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 134,
+      "category": "extraction",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 10
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 135,
+      "category": "extraction",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 136,
+      "category": "extraction",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 137,
+      "category": "extraction",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 138,
+      "category": "extraction",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 139,
+      "category": "extraction",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 140,
+      "category": "extraction",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 141,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 142,
+      "category": "stem",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 143,
+      "category": "stem",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 144,
+      "category": "stem",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 2
+        }
+      }
+    },
+    {
+      "question_id": 145,
+      "category": "stem",
+      "reference_turn1": true,
+      "reference_turn2": true,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 146,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 147,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 148,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 149,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 150,
+      "category": "stem",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 151,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 4
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 152,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 1
+        },
+        "2": {
+          "status": "scored",
+          "total": 2
+        }
+      }
+    },
+    {
+      "question_id": 153,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 154,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 155,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 156,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 157,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 158,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 4
+        },
+        "2": {
+          "status": "scored",
+          "total": 0
+        }
+      }
+    },
+    {
+      "question_id": 159,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 2
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    },
+    {
+      "question_id": 160,
+      "category": "humanities",
+      "reference_turn1": false,
+      "reference_turn2": false,
+      "turns": {
+        "1": {
+          "status": "scored",
+          "total": 0
+        },
+        "2": {
+          "status": "scored",
+          "total": 1
+        }
+      }
+    }
+  ]
+}

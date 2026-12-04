@@ -1,0 +1,23 @@
+{
+  "model_id": "polka_1.1b_chat",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 0.9269523060796646,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:14:55.426961+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:14:55.427107+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:14:55.427351+00:00"
+    }
+  }
+}

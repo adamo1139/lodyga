@@ -1,0 +1,37 @@
+# Poziomka SFT run5 (polskie-sprawy-v3), iter_0000212, wariant nothink.
+#   serwer: /media/nvme_2tb/maked/poziomka_train/poziomka_sft_run5_polskie_sprawy_v3_16384_hf/iter_0000212_qnorm_fix
+#
+# Serwer: okno 16384, RoPE 640000 - jak w wierszach `-7 (16k/640k)`, żeby wiersze
+# dały się porównać.
+#
+# UWAGA na artefakt: pierwszy eksport tego checkpointu do HF gubił normalizacje
+# query/key (`attention.query_layernorm` / `key_layernorm`, po 128 wartości na
+# warstwę). Model mielił wtedy podsłowa nazw ról - `ssi`, `stant`, `ser` - i to
+# przy temperaturze 0, bez szablonu w prompcie, zarówno na sglangu, jak i na
+# transformersach. Wszystko inne się zgadzało: config bajtowo identyczny z `-7`,
+# to samo md5 tokenizera, RMS wag 0,0327 wobec 0,0326, zero NaN, spójny indeks
+# safetensors, a trening raportował zdrowe lm loss 0,96 przy normie gradientu
+# 0,15. Dlatego mierzymy katalog `_qnorm_fix`, a NIE `iter_0000212`.
+#
+# Sampling dobrany pod 16k/640k w serii run4 i przeniesiony tu bez zmian; sonda
+# na tym checkpointcie daje 0 pustych, 0 urwanych i 0-2/16 zapętlonych.
+[model]
+id = "poziomka_run5_0212_ctx16k"
+
+[chat_template]
+enable_thinking = false
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "/media/nvme_2tb/maked/poziomka_train/poziomka_sft_run5_polskie_sprawy_v3_16384_hf/iter_0000212_qnorm_fix"
+mode = "chat"
+concurrency = 80
+timeout = 600
+
+[generation]
+max_tokens = 7800
+temperature = 0.6
+top_p = 0.9
+min_p = 0.05
+frequency_penalty = 0.15
+stop = ["<|im_end|>"]

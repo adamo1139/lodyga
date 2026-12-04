@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_instruct_2026_09_30_5_t08",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 1.643609842144433,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-30T22:36:38.594419+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-30T22:36:38.594549+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-30T22:36:38.594670+00:00"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "apt3_1b_instruct",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 0.3833333333333333,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:30:58.689260+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:30:58.689385+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-09-16T23:30:58.689505+00:00"
+    }
+  }
+}

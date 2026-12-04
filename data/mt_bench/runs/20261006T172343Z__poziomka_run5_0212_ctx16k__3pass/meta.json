@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_run5_0212_ctx16k",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 1.7339398734177216,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:26:43.691498+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:26:43.691633+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-06T17:26:43.691755+00:00"
+    }
+  }
+}

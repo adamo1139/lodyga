@@ -1,0 +1,21 @@
+# Bielik 11B v3.1 Instruct, Z ROZUMOWANIEM (reasoning_effort = max), GREEDY:
+# temperature 0,0 i zadnych innych parametrow samplera. Serwer jak
+# w config.bielik-11b-v3.1.toml (vLLM 0.34.0, parser `bielik`, bf16).
+#
+# Para z config.bielik-11b-v3.1-think.toml (t0,3 -> 7,56): rozni je TYLKO
+# temperatura. Przy greedy ryzyko zapetlen w sladzie jest wieksze niz przy t0,3
+# - v3.2 na t0,3 zapetlal sie w ok. 10% tur, v3.1 na t0,3 w zadnej.
+[model]
+id = "bielik_11b_v3.1_instruct_think_max_greedy"
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "/media/nvme_2tb/maked/models/Bielik-11B-v3.1-Instruct"
+mode = "chat"
+concurrency = 80
+timeout = 900
+
+[generation]
+max_tokens = 16000
+temperature = 0.0
+chat_template_kwargs = { reasoning_effort = "max" }

@@ -1,0 +1,48 @@
+{
+  "protocol": "Łodyga 0.1",
+  "passes": 3,
+  "mean_score": 1.3725210970464135,
+  "score_range": [
+    1.35625,
+    1.4050632911392404
+  ],
+  "score_stdev": 0.02818236677927207,
+  "per_pass": [
+    {
+      "pass": "pass-1",
+      "score": 1.35625,
+      "ci95": [
+        1.05625,
+        1.6875
+      ],
+      "scored_turns": 160,
+      "unscored_turns": 0,
+      "empty_answers": 0,
+      "judge_model": "openai/gpt-5.6-luna"
+    },
+    {
+      "pass": "pass-2",
+      "score": 1.4050632911392404,
+      "ci95": [
+        1.1075949367088607,
+        1.7169811320754718
+      ],
+      "scored_turns": 158,
+      "unscored_turns": 2,
+      "empty_answers": 0,
+      "judge_model": "openai/gpt-5.6-luna"
+    },
+    {
+      "pass": "pass-3",
+      "score": 1.35625,
+      "ci95": [
+        1.08125,
+        1.65625
+      ],
+      "scored_turns": 160,
+      "unscored_turns": 0,
+      "empty_answers": 0,
+      "judge_model": "openai/gpt-5.6-luna"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "mistral_small_4_2603_think",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "mistral_small_4_2603_think"
+    },
+    "api": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "mistralai/mistral-small-2603",
+      "mode": "chat",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "concurrency": 32,
+      "timeout": 300
+    },
+    "generation": {
+      "max_tokens": 120000,
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "reasoning_effort": "high"
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "started": "2026-10-05T21:34:57.717571+00:00",
+      "questions": 80,
+      "turns": 160,
+      "empty_answers": 5,
+      "failed_requests": 4,
+      "api_mode": "chat",
+      "prefill": null,
+      "system_prompt": null,
+      "finished": "2026-10-05T21:39:00.497196+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "started": "2026-10-05T21:39:00.500354+00:00",
+      "judge_model": "openai/gpt-5.6-luna",
+      "sampling": {
+        "seed": 42,
+        "service_tier": "flex",
+        "reasoning_effort": "none",
+        "max_tokens": 2000
+      },
+      "scored": 160,
+      "unscored": {},
+      "finished": "2026-10-05T21:39:09.050265+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "started": "2026-10-05T21:39:09.051254+00:00",
+      "score": 7.8875,
+      "ci95": [
+        7.4375,
+        8.325
+      ],
+      "scored_turns": 160,
+      "unscored_turns": 0,
+      "finished": "2026-10-05T21:39:10.982241+00:00"
+    }
+  },
+  "score": 7.8875
+}

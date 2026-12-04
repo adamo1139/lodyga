@@ -1,0 +1,5 @@
+{
+  "model_id": "mistral_small_4_2603_think",
+  "passes": 3,
+  "kind": "multipass"
+}

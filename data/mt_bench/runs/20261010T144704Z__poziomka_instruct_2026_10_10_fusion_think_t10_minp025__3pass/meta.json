@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_instruct_2026_10_10_fusion_think_t10_minp025",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 1.130695539102513,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-10T14:52:22.890760+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-10T14:52:22.890885+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-10T14:52:22.891005+00:00"
+    }
+  }
+}

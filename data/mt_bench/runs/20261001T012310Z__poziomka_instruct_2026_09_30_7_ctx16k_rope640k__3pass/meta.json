@@ -1,0 +1,23 @@
+{
+  "model_id": "poziomka_instruct_2026_09_30_7_ctx16k_rope640k",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 1.659156648886766,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-01T01:25:23.075646+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-01T01:25:23.075775+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-01T01:25:23.075896+00:00"
+    }
+  }
+}

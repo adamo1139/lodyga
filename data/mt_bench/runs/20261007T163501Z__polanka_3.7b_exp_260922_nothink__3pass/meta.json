@@ -1,0 +1,23 @@
+{
+  "model_id": "polanka_3.7b_exp_260922_nothink",
+  "passes": 3,
+  "kind": "multipass",
+  "score": 1.3363600628930818,
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-07T16:38:34.035482+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-07T16:38:34.035613+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "passes": 3,
+      "finished": "2026-10-07T16:38:34.035738+00:00"
+    }
+  }
+}

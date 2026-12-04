@@ -1,0 +1,75 @@
+{
+  "protocol": "Łodyga 0.1",
+  "model_id": "poziomka_run5_0212_qnormfix_ctx16k_rope640k_prefill",
+  "questions_file": "/home/adamo/projects/pretain_pol/eval_sft/polish_mt_bench/data/mt_bench/question.jsonl",
+  "model_config": {
+    "model": {
+      "id": "poziomka_run5_0212_qnormfix_ctx16k_rope640k_prefill",
+      "tokenizer": "/home/adamo/projects/pretain_pol/Ling-V2/chat/poziomka_sft_run5_polskie_sprawy_v3_16384_hf/iter_0000212",
+      "trust_remote_code": true
+    },
+    "chat_template": {
+      "prefill": "<think>\nUżytkownik"
+    },
+    "api": {
+      "base_url": "http://192.168.1.26:2300/v1",
+      "model": "/media/nvme_2tb/maked/poziomka_train/poziomka_sft_run5_polskie_sprawy_v3_16384_hf/iter_0000212_qnorm_fix",
+      "mode": "completions",
+      "concurrency": 80,
+      "timeout": 600
+    },
+    "generation": {
+      "max_tokens": 7800,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "min_p": 0.05,
+      "frequency_penalty": 0.15,
+      "stop": [
+        "<|im_end|>"
+      ]
+    }
+  },
+  "stages": {
+    "generate": {
+      "status": "complete",
+      "started": "2026-10-06T17:45:49.896719+00:00",
+      "questions": 80,
+      "turns": 160,
+      "empty_answers": 0,
+      "failed_requests": 0,
+      "api_mode": "completions",
+      "prefill": "<think>\nUżytkownik",
+      "system_prompt": null,
+      "finished": "2026-10-06T17:50:10.348460+00:00"
+    },
+    "judge": {
+      "status": "complete",
+      "started": "2026-10-06T17:50:10.352165+00:00",
+      "judge_model": "openai/gpt-5.6-luna",
+      "sampling": {
+        "seed": 42,
+        "service_tier": "flex",
+        "reasoning_effort": "none",
+        "max_tokens": 2000
+      },
+      "scored": 159,
+      "unscored": {
+        "invalid_json": 1
+      },
+      "finished": "2026-10-06T17:50:18.100235+00:00"
+    },
+    "aggregate": {
+      "status": "complete",
+      "started": "2026-10-06T17:50:18.101676+00:00",
+      "score": 0.6352201257861635,
+      "ci95": [
+        0.44654088050314467,
+        0.8553459119496856
+      ],
+      "scored_turns": 159,
+      "unscored_turns": 1,
+      "finished": "2026-10-06T17:50:19.256477+00:00"
+    }
+  },
+  "score": 0.6352201257861635
+}
