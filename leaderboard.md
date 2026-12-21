@@ -36,6 +36,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | Bielik-4.5B-v3-Instruct | chat | brak | 3 | **5,69** | 5,60–5,86 | 0 | 97% | 4,77 | 5,73 | 5,35 | 8,54 | 4,87 | 5,85 | 5,03 | 5,55 |
 | bielik-pl-minitron-7b-nauka-lotnictwa-2 | chat | nie | 3 | **5,29** | 5,23–5,33 | 0 | 94% | 6,27 | 5,68 | 4,77 | 6,89 | 2,85 | 5,62 | 4,78 | 5,48 |
 | LFM3-1.7B | chat | nie | 3 | **4,96** | 4,87–5,02 | 0 | 93% | 3,43 | 3,38 | 4,13 | 8,24 | 6,30 | 6,15 | 3,83 | 4,30 |
+| loopy-pica-1.7B-SFT-FTPO-21-12-2026 | chat | tak | 3 | **4,34** | 4,09–4,48 | 21 | 82% | 3,22 | 3,28 | 3,47 | 6,67 | 4,88 | 6,35 | 3,72 | 3,15 |
 | Bielik-1.5B-v3-Instruct | chat | brak | 3 | **3,83** | 3,72–3,96 | 0 | 93% | 3,95 | 4,00 | 2,77 | 6,02 | 2,87 | 4,15 | 3,38 | 3,65 |
 | bielik-1.5b-nauka-lotnictwa-1-pilot | chat | nie | 3 | **3,78** | 3,58–3,95 | 0 | 90% | 4,47 | 4,86 | 2,58 | 4,28 | 2,35 | 3,28 | 3,65 | 4,80 |
 | bielik-pl-minitron-7b-nauka-lotnictwa-2 (fp0,05 rep1,01) | chat | tak | 1 | **3,50** | — | 30 | 76% | 3,30 | 4,20 | 3,75 | 4,74 | 1,15 | 5,20 | 3,26 | 2,45 |
@@ -399,6 +400,19 @@ serwerze i samplerze autorów (`T 0,1 / top_k 50 / repetition_penalty 1,1`).
 OpenRouter (`liquid/lfm-3-1.7b`) wymusza rozumowanie i odrzuca jego wyłączenie,
 dlatego nie z niego. Przy `enable_thinking = false` model nie rozumował w żadnej
 turze sondy. Ślad, gdy jest, prowadzi po angielsku.
+
+**`loopy-pica-1.7B-SFT-FTPO-21-12-2026`** ([RockTheBoat](https://huggingface.co/RockTheBoat/loopy-pica-1.7B-SFT-FTPO-21-12-2026))
+to architektura LFM3, mierzona na endpoincie vLLM autorów (`--reasoning-parser
+qwen3`) z ich samplerem: `t0,7 / top_p 0,95 / top_k 40 / repetition_penalty
+1,05`, `max_tokens 40000`, `enable_thinking = true`, `preserve_thinking = false`.
+Model jest przeznaczony do pracy z rozumowaniem, więc wiersz jest tylko jeden.
+Puste tury (7 na przebieg, 21 na 480) to głównie pętle w śladzie rozumowania:
+16 z nich ma 80–130 tys. znaków i 71–98% powtórzonych 8-gramów, dwie to długie
+rozumowania bez pętli, które przekroczyły budżet, a trzy kończą się po krótkim
+śladzie bez odpowiedzi. Pętle występują mimo `repetition_penalty 1,05`,
+najczęściej w turze 2 matematyki, rozumowania i programowania. Niski udział
+polszczyzny wynika z pustych i nierozstrzygniętych tur; odpowiedzi w innym
+języku to 5 na przebieg.
 
 **`Bielik-11B-v3.1-Instruct`** ([cpral](https://huggingface.co/cpral/Bielik-11B-v3.1-Instruct-ungated))
 na vLLM 0.34 z parserem `bielik` z `speakleash/bielik-tools`. Rozumowanie steruje

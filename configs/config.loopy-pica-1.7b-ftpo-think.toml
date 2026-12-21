@@ -1,0 +1,35 @@
+# Loopy Pica 1.7B SFT FTPO 21-12-2026, wariant Z ROZUMOWANIEM.
+#   https://huggingface.co/RockTheBoat/loopy-pica-1.7B-SFT-FTPO-21-12-2026
+#
+# Architektura LFM3 (tag `lfm3`, custom_code), serwowany przez vLLM:
+# model `pica77kq3`, parser rozumowania qwen3, okno 73 728, 8 replik.
+#
+# Sampler i kwargs szablonu dokladnie wg autorow: temperature 0,7 / top_p 0,95 /
+# top_k 40 / repetition_penalty 1,05, max_tokens 40 000,
+# enable_thinking = true, preserve_thinking = false.
+#
+# max_tokens 40 000 przekracza regule podwojnego budzetu (2 x 40 000 > 73 728).
+# Do tury 2 trafia jednak tylko ODPOWIEDZ z tury 1, bez sladu
+# (preserve_thinking = false), wiec przekroczenie okna grozi dopiero wtedy, gdy
+# prompt tury 2 przekroczy ok. 33 700 tokenow. Przy MT-Benchu to malo prawdopodobne.
+#
+# `chat_template_kwargs` idzie w [generation] (harness przekazuje ja bez zmian).
+# Sekcji [chat_template] nie ma, zeby harness nie nadpisal tych kwargs wlasnym
+# enable_thinking - bo zgubilby preserve_thinking.
+[model]
+id = "loopy_pica_1.7b_ftpo_think"
+
+[api]
+base_url = "http://127.0.0.1:8002/v1"
+model = "pica77kq3"
+mode = "chat"
+concurrency = 80
+timeout = 1800
+
+[generation]
+max_tokens = 40000
+temperature = 0.7
+top_p = 0.95
+top_k = 40
+repetition_penalty = 1.05
+chat_template_kwargs = { enable_thinking = true, preserve_thinking = false }
