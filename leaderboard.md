@@ -74,6 +74,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-09-30-4 (8k/84k, t0,8) | chat | nie | 3 | **1,58** | 1,44–1,70 | 0 | 92% | 2,55 | 2,57 | 1,60 | 0,91 | 0,32 | 0,77 | 1,50 | 2,38 |
 | poziomka-instruct-2026-09-30-6 (8k/84k, t0,8) | chat | nie | 3 | **1,58** | 1,49–1,62 | 0 | 96% | 2,43 | 2,45 | 1,65 | 0,98 | 0,58 | 0,97 | 1,50 | 2,02 |
 | poziomka-instruct-2026-09-30-7 (8k/84k) | chat | nie | 3 | **1,57** | 1,28–1,88 | 0 | 93% | 2,33 | 2,23 | 1,77 | 1,35 | 0,38 | 0,97 | 1,48 | 2,05 |
+| poziomka-instruct-2026-12-24-experimental-OPRD (run15 + OPRD-Bridge 250, 16k/640k) | chat | nie | 3 | **1,56** | 1,52–1,60 | 0 | 97% | 2,40 | 2,67 | 1,23 | 0,71 | 0,97 | 1,13 | 1,27 | 2,05 |
 | poziomka-instruct-2026-09-30-5 (8k/84k) | chat | nie | 3 | **1,54** | 1,49–1,61 | 0 | 94% | 2,15 | 2,27 | 1,25 | 1,46 | 0,58 | 1,23 | 1,40 | 1,95 |
 | poziomka kd run17/iter_0000788 (destylacja RKL k10 z Bielik-v3-Instruct, v8, t0,8) | chat | nie | 3 | **1,54** | 1,48–1,59 | 1 | 96% | 2,18 | 2,36 | 1,63 | 0,66 | 0,20 | 0,72 | 1,72 | 2,87 |
 | poziomka-instruct-2026-09-30-7 (16k/640k, sampler ucznia) | chat | nie | 3 | **1,54** | 1,38–1,62 | 1 | 95% | 2,88 | 1,98 | 1,20 | 1,02 | 0,37 | 0,75 | 1,52 | 2,58 |
@@ -422,6 +423,15 @@ różnicę do v3.0 (7,53): sampler zalecany przez autorów (`t0,3`) zamiast
 protokolarnego kosztuje 0,25, a wycięcie system promptu (`provider_system_prompt
 = false`) nie pomaga (7,08 wobec 7,25). Po wyrównaniu obu v3.1 zostaje
 słabszy od v3.0, głównie w matematyce (7,9–8,1 wobec 9,06).
+
+**`poziomka-instruct-2026-12-24-experimental-OPRD`** ([RockTheBoat](https://huggingface.co/RockTheBoat/poziomka-instruct-2026-12-24-experimental-OPRD))
+to run15 (iter 5214, 2,25) po 250 krokach OPRD-Bridge: destylacji reprezentacji
+pośrednich z `instruktor-lotnictwa-7B-2` przez most rangi 8, bez straty KL na
+tokenach, z limitem 256 tokenów odpowiedzi. Mierzony tym samym klasycznym
+samplerem co run15, na sglang. Traci 0,69 (1,56 wobec 2,25) przy rozrzucie
+0,08, w obu turach podobnie (T1 −0,71, T2 −0,67), najmocniej w matematyce,
+naukach ścisłych i humanistyce. Pustych tur brak, polszczyzny więcej (97%
+wobec 94%), więc spadek to jakość odpowiedzi, nie pętle.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
