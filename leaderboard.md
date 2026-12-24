@@ -45,6 +45,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k) | chat | nie | 3 | **2,30** | 2,21–2,44 | 0 | 91% | 3,22 | 3,82 | 2,20 | 1,50 | 1,08 | 0,92 | 2,50 | 3,12 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k, t0,8) | chat | nie | 3 | **2,26** | 2,14–2,37 | 0 | 89% | 3,40 | 3,30 | 1,97 | 2,00 | 0,78 | 1,20 | 2,30 | 3,12 |
+| poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
 | poziomka sft run25/iter_0006865 (v8 + jakość50, gbs4, 16k/640k) | chat | nie | 3 | **2,25** | 2,21–2,28 | 0 | 88% | 3,21 | 3,69 | 2,42 | 1,46 | 0,85 | 0,94 | 2,38 | 3,03 |
 | poziomka sft run23/iter_0003433 (v8 + jakość50, gbs8, 16k/640k) | chat | nie | 3 | **2,23** | 2,11–2,29 | 0 | 92% | 3,12 | 3,42 | 2,32 | 1,40 | 0,78 | 0,87 | 2,65 | 3,22 |
@@ -432,6 +433,14 @@ samplerem co run15, na sglang. Traci 0,69 (1,56 wobec 2,25) przy rozrzucie
 0,08, w obu turach podobnie (T1 −0,71, T2 −0,67), najmocniej w matematyce,
 naukach ścisłych i humanistyce. Pustych tur brak, polszczyzny więcej (97%
 wobec 94%), więc spadek to jakość odpowiedzi, nie pętle.
+
+**`poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10`** ([RockTheBoat](https://huggingface.co/RockTheBoat/poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10))
+to OPRD-250 po 90 krokach PowerOPD (alpha 10, KL na próbkowanych tokenach
+świeżych odpowiedzi ucznia, nauczyciel `instruktor-lotnictwa-7B-2`). Odrabia
+całą stratę po OPRD (1,56 → 2,26) i wraca do poziomu run15 (2,25), ale profil
+jest inny: tura 1 rośnie (2,56 wobec 2,46; role +1,07, piśmiennictwo +0,66),
+tura 2 zostaje lekko poniżej (1,96 wobec 2,03), a rozumowanie, matematyka
+i kod są słabsze w obu turach. Role to jedyna kategoria lepsza w obu turach.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
