@@ -118,6 +118,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka sft 2026-09-24/iter_0000498 (8k/84k, t0,8) | chat | tak | 3 | **1,08** | 0,96–1,22 | 45 | 85% | 2,23 | 1,87 | 0,37 | 1,05 | 0,47 | 0,73 | 0,67 | 1,28 |
 | cpral/poziomka-instruct-2026-10-10 (8k/84k, t1,0 min_p 0,25 fp0,05) | chat | tak | 3 | **1,07** | 1,00–1,14 | 109 | 72% | 2,03 | 1,74 | 0,80 | 0,51 | 0,47 | 0,58 | 1,17 | 1,27 |
 | poziomka sft 2026-09-24/iter_0000200 (8k/84k) | chat | nie | 3 | **1,07** | 1,02–1,12 | 0 | 93% | 2,08 | 1,35 | 1,40 | 1,22 | 0,20 | 0,65 | 0,72 | 0,97 |
+| poziomka-link-256d-50 (16k/640k) | chat | nie | 3 | **1,07** | 0,96–1,16 | 0 | 98% | 2,07 | 1,97 | 0,98 | 0,28 | 0,15 | 0,73 | 0,82 | 1,55 |
 | poziomka sft run21/iter_0004094 (jakość50, gbs16, 16k/640k, fp0,05) | chat | tak | 1 | **1,06** | — | 58 | 58% | 2,10 | 1,50 | 0,85 | 0,90 | 0,55 | 0,25 | 0,70 | 1,65 |
 | poziomka sft 2026-09-14/iter_0001718 | compl. | tak | 3 | **1,06** | 0,92–1,16 | 12 | 87% | 2,07 | 1,86 | 0,97 | 1,22 | 0,05 | 0,58 | 0,55 | 1,22 |
 | poziomka sft 2026-09-24/iter_0000400 (8k/84k, t0,8) | chat | tak | 3 | **1,05** | 0,94–1,18 | 36 | 84% | 2,25 | 1,40 | 0,95 | 0,76 | 0,32 | 0,57 | 0,82 | 1,32 |
@@ -441,6 +442,13 @@ całą stratę po OPRD (1,56 → 2,26) i wraca do poziomu run15 (2,25), ale prof
 jest inny: tura 1 rośnie (2,56 wobec 2,46; role +1,07, piśmiennictwo +0,66),
 tura 2 zostaje lekko poniżej (1,96 wobec 2,03), a rozumowanie, matematyka
 i kod są słabsze w obu turach. Role to jedyna kategoria lepsza w obu turach.
+
+**`poziomka-link-256d-50`** to lokalny checkpoint po 50 krokach treningu
+„link” 256d (`poziomka_link/runs/link-256d-50steps-20261224-190203/step_00050`),
+mierzony tym samym klasycznym samplerem co run15, OPRD i PowerOPD. Odpowiedzi
+są płynne i polskie (98%, bez pustych tur), ale ogólnikowe i często omijają
+zadanie (np. łamigłówkę odsyłają do „profesjonalisty”); najmocniej tracą
+matematyka i kod.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),

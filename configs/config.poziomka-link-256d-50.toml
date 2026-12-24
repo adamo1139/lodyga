@@ -1,0 +1,30 @@
+# Poziomka "link" 256d, 50 krokow. Wariant nothink (model instruct, bez
+# rozumowania).
+#   serwer: sglang dp=8, lokalnie
+#   /media/nvme_2tb/maked/poziomka_link/runs/link-256d-50steps-20261224-190203/step_00050
+#
+# Sampler KLASYCZNY dla Poziomki, ten sam co run15 (2,25), OPRD-250 (1,56)
+# i PowerOPD-a10-90 (2,26).
+#
+# Sonda: 0% smieci przy t0 i t0,8, 0 pustych i 0 urwanych tur w nothink,
+# zapetlone 3/16 przy t0,3 i 2/16 przy t0,8.
+[model]
+id = "poziomka_link_256d_50"
+
+[chat_template]
+enable_thinking = false
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "poziomka-link-256d-50"
+mode = "chat"
+concurrency = 80
+timeout = 600
+
+[generation]
+max_tokens = 7800
+temperature = 0.6
+top_p = 0.9
+min_p = 0.05
+frequency_penalty = 0.15
+stop = ["<|im_end|>"]
