@@ -53,6 +53,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka sft run26/iter_0013729 (v8 + jakość50, gbs2, 16k/640k) | chat | nie | 3 | **2,15** | 2,14–2,17 | 0 | 90% | 2,95 | 3,50 | 2,13 | 1,38 | 0,95 | 1,00 | 2,22 | 3,07 |
 | Slayer1B-1.09-Instruct-26.11 | chat | brak | 3 | **2,14** | 2,13–2,15 | 0 | 92% | 3,30 | 3,22 | 2,03 | 1,03 | 0,32 | 0,83 | 2,77 | 3,63 |
 | poziomka-instruct-2026-10-13-della (16k/640k) | chat | nie | 3 | **2,13** | 1,99–2,24 | 0 | 90% | 3,10 | 3,39 | 1,68 | 1,70 | 0,94 | 1,17 | 2,10 | 2,98 |
+| oprd link opd 370 (16k/640k) | chat | nie | 3 | **2,13** | 2,04–2,23 | 0 | 97% | 3,03 | 3,90 | 1,83 | 0,81 | 0,43 | 0,87 | 2,55 | 3,53 |
 | poziomka-instruct-2026-10-10-della (16k/640k) | chat | nie | 3 | **2,12** | 2,01–2,18 | 0 | 95% | 3,58 | 2,90 | 2,03 | 1,54 | 0,37 | 1,23 | 2,40 | 2,87 |
 | cpral/poziomka-instruct-2026-10-10 (16k/640k) | chat | nie | 3 | **2,12** | 1,99–2,24 | 0 | 95% | 3,62 | 3,75 | 1,97 | 1,39 | 0,40 | 1,03 | 2,10 | 2,82 |
 | poziomka-link50-poweropd-a10 (link-256d-50 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,12** | 1,89–2,28 | 0 | 97% | 3,12 | 3,82 | 1,72 | 1,16 | 0,52 | 1,03 | 2,34 | 3,23 |
@@ -457,6 +458,13 @@ matematyka i kod.
 stratę po link (+1,05), ale nie przebija run15 ani OPRD-PowerOPD (2,26). Tura 1
 jest na poziomie OPRD-PowerOPD (2,55), różnica leży w turze 2 (1,69 wobec 1,96
 i 2,03 u run15). Rozrzut przebiegów jest większy niż zwykle (1,89–2,28).
+
+**`oprd link opd 370`** to lokalny checkpoint
+`poziomka_link/runs/link-top16-370steps-20261225-014638/step_00370` (w API jako
+`poziomka-link-256d-370`), mierzony tym samym klasycznym samplerem. Wynik
+równy Final (2,13 wobec 2,12) przy połowie rozrzutu, tura 2 lepsza niż w Final
+(1,80 wobec 1,69), ale nadal poniżej run15 (2,03). Najwyższa w serii
+humanistyka (3,53), najniższa po naprawie matematyka (0,81).
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
