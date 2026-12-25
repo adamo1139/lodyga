@@ -55,6 +55,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-10-13-della (16k/640k) | chat | nie | 3 | **2,13** | 1,99–2,24 | 0 | 90% | 3,10 | 3,39 | 1,68 | 1,70 | 0,94 | 1,17 | 2,10 | 2,98 |
 | poziomka-instruct-2026-10-10-della (16k/640k) | chat | nie | 3 | **2,12** | 2,01–2,18 | 0 | 95% | 3,58 | 2,90 | 2,03 | 1,54 | 0,37 | 1,23 | 2,40 | 2,87 |
 | cpral/poziomka-instruct-2026-10-10 (16k/640k) | chat | nie | 3 | **2,12** | 1,99–2,24 | 0 | 95% | 3,62 | 3,75 | 1,97 | 1,39 | 0,40 | 1,03 | 2,10 | 2,82 |
+| poziomka-link50-poweropd-a10 (link-256d-50 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,12** | 1,89–2,28 | 0 | 97% | 3,12 | 3,82 | 1,72 | 1,16 | 0,52 | 1,03 | 2,34 | 3,23 |
 | poziomka sft run21/iter_0004094 (jakość50, gbs16, 16k/640k) | chat | nie | 3 | **2,11** | 1,96–2,21 | 0 | 94% | 3,15 | 3,50 | 2,12 | 1,46 | 0,53 | 0,90 | 2,35 | 2,82 |
 | poziomka kd run14/iter_0000635 (destylacja RKL k40, 8k→16k, gbs64) | chat | nie | 3 | **2,09** | 1,98–2,16 | 0 | 90% | 2,85 | 3,40 | 1,77 | 1,68 | 1,17 | 0,72 | 2,30 | 2,85 |
 | poziomka kd run18/iter_0000197 (destylacja RKL k10 + CEEOS z Bielik-v3-Instruct, v8, t0,8, concurrency 8) | chat | nie | 3 | **2,09** | 2,03–2,22 | 4 | 96% | 3,08 | 3,40 | 1,80 | 0,95 | 0,53 | 1,30 | 2,40 | 3,20 |
@@ -449,6 +450,13 @@ mierzony tym samym klasycznym samplerem co run15, OPRD i PowerOPD. Odpowiedzi
 są płynne i polskie (98%, bez pustych tur), ale ogólnikowe i często omijają
 zadanie (np. łamigłówkę odsyłają do „profesjonalisty”); najmocniej tracą
 matematyka i kod.
+
+**`poziomka-link50-poweropd-a10`** to link-256d-50 po 90 krokach PowerOPD
+(alpha 10, pp6), tym samym przepisem co OPRD-PowerOPD-a10. Łańcuch: run15
+(2,25) → link 50 (1,07) → PowerOPD 90 (2,12). PowerOPD odrabia prawie całą
+stratę po link (+1,05), ale nie przebija run15 ani OPRD-PowerOPD (2,26). Tura 1
+jest na poziomie OPRD-PowerOPD (2,55), różnica leży w turze 2 (1,69 wobec 1,96
+i 2,03 u run15). Rozrzut przebiegów jest większy niż zwykle (1,89–2,28).
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
