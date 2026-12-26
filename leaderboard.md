@@ -46,6 +46,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k) | chat | nie | 3 | **2,30** | 2,21–2,44 | 0 | 91% | 3,22 | 3,82 | 2,20 | 1,50 | 1,08 | 0,92 | 2,50 | 3,12 |
 | poziomka-run15-poweropd-a10 (run15 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,27** | 2,24–2,29 | 0 | 96% | 3,13 | 4,20 | 1,92 | 1,17 | 0,82 | 1,15 | 2,53 | 3,15 |
+| poziomka-oprd-link-v04-100 (16k/640k) | chat | nie | 3 | **2,27** | 2,00–2,42 | 0 | 91% | 3,38 | 3,92 | 1,73 | 1,33 | 0,63 | 1,25 | 2,46 | 3,47 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k, t0,8) | chat | nie | 3 | **2,26** | 2,14–2,37 | 0 | 89% | 3,40 | 3,30 | 1,97 | 2,00 | 0,78 | 1,20 | 2,30 | 3,12 |
 | poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
@@ -490,6 +491,11 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   U+FFFD; nie był mierzony. Po SFT: 2,47, najlepsza Poziomka na tablicy, jedyna
   w serii z poprawą obu tur (T1 2,66, T2 2,28). Brak kontroli: nie wiadomo, ile
   daje sam SFT 20k na czystym run15.
+- **`poziomka-oprd-link-v04-100`** (`runs/link-v04-train-*/rolling/step_00100`):
+  2,27, pierwszy link, który bez naprawy PowerOPD trzyma poziom run15 (v02 i
+  nopca po 100 krokach spadały do 1,55–1,64); tura 2 też bez straty (2,02).
+  Rozrzut duży (2,00–2,42): przebieg 1 przegrywa szeroko, bez pustych tur
+  i bez nadmiaru pętli, więc to szum próbkowania, nie awaria.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
