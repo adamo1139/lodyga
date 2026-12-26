@@ -1,0 +1,29 @@
+# Poziomka run15 (iter 5214, 2,25) po 90 krokach PowerOPD (alpha 10)
+# BEZPOSREDNIO, bez OPRD ani link. Kontrola dla OPRD-PowerOPD (2,26) i Final.
+# Wariant nothink (model instruct).
+#   serwer: sglang, 1 GPU, max-running-requests 80, lokalnie
+#   /media/nvme_2tb/maked/poziomka_link/runs/run15-poweropd-a10-90steps-20261225-202331/step_00090
+#
+# Sonda: 0% smieci, 0 pustych tur w nothink, zapetlone 0/16 przy t0,3
+# i 1/16 przy t0,8.
+# Sampler KLASYCZNY dla Poziomki (t0,6), ten sam co run15, OPRD, PowerOPD i link.
+[model]
+id = "poziomka_run15_poweropd_a10_90"
+
+[chat_template]
+enable_thinking = false
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "/media/nvme_2tb/maked/poziomka_link/runs/run15-poweropd-a10-90steps-20261225-202331/step_00090"
+mode = "chat"
+concurrency = 80
+timeout = 600
+
+[generation]
+max_tokens = 7800
+temperature = 0.6
+top_p = 0.9
+min_p = 0.05
+frequency_penalty = 0.15
+stop = ["<|im_end|>"]

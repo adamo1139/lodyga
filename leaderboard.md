@@ -42,8 +42,10 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | bielik-pl-minitron-7b-nauka-lotnictwa-2 (fp0,05 rep1,01) | chat | tak | 1 | **3,50** | — | 30 | 76% | 3,30 | 4,20 | 3,75 | 4,74 | 1,15 | 5,20 | 3,26 | 2,45 |
 | Qra-13B-chat | chat | brak | 3 | **3,30** | 3,12–3,40 | 0 | 90% | 3,90 | 4,03 | 3,87 | 2,05 | 1,53 | 3,32 | 3,57 | 4,12 |
 | bielik-1.5b-nauka-lotnictwa-1-pilot | chat | tak | 3 | **2,77** | 2,71–2,87 | 38 | 87% | 2,78 | 3,29 | 2,13 | 4,05 | 1,38 | 3,17 | 2,30 | 3,13 |
+| poziomka-oprd-link-v03-sft20k (v03-1000 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,47** | 2,39–2,52 | 0 | 94% | 3,67 | 3,62 | 2,00 | 1,62 | 1,15 | 1,28 | 2,90 | 3,57 |
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k) | chat | nie | 3 | **2,30** | 2,21–2,44 | 0 | 91% | 3,22 | 3,82 | 2,20 | 1,50 | 1,08 | 0,92 | 2,50 | 3,12 |
+| poziomka-run15-poweropd-a10 (run15 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,27** | 2,24–2,29 | 0 | 96% | 3,13 | 4,20 | 1,92 | 1,17 | 0,82 | 1,15 | 2,53 | 3,15 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k, t0,8) | chat | nie | 3 | **2,26** | 2,14–2,37 | 0 | 89% | 3,40 | 3,30 | 1,97 | 2,00 | 0,78 | 1,20 | 2,30 | 3,12 |
 | poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
@@ -73,11 +75,13 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-09-30-7 (16k/640k, t0,6 min_p) | chat | nie | 3 | **1,66** | 1,56–1,78 | 0 | 94% | 2,85 | 2,72 | 1,43 | 0,89 | 0,25 | 0,97 | 1,72 | 2,38 |
 | poziomka-instruct-2026-09-30-1 (8k/84k, t0,8) | chat | nie | 3 | **1,65** | 1,52–1,85 | 0 | 95% | 2,52 | 2,66 | 1,72 | 1,43 | 0,32 | 0,83 | 1,38 | 2,42 |
 | poziomka-instruct-2026-09-30-5 (8k/84k, t0,8) | chat | nie | 3 | **1,64** | 1,58–1,70 | 0 | 94% | 2,72 | 2,24 | 1,53 | 1,13 | 0,45 | 0,67 | 1,83 | 2,55 |
+| poziomka-oprd-link-nopca-100 (16k/640k) | chat | nie | 3 | **1,64** | 1,53–1,72 | 0 | 95% | 2,62 | 2,58 | 1,67 | 0,79 | 0,23 | 0,90 | 1,64 | 2,62 |
 | poziomka-instruct-2026-09-30-6 (8k/84k) | chat | nie | 3 | **1,61** | 1,44–1,83 | 0 | 95% | 2,00 | 2,58 | 1,78 | 1,42 | 0,80 | 1,13 | 1,55 | 1,63 |
 | poziomka-instruct-2026-09-30-4 (8k/84k, t0,8) | chat | nie | 3 | **1,58** | 1,44–1,70 | 0 | 92% | 2,55 | 2,57 | 1,60 | 0,91 | 0,32 | 0,77 | 1,50 | 2,38 |
 | poziomka-instruct-2026-09-30-6 (8k/84k, t0,8) | chat | nie | 3 | **1,58** | 1,49–1,62 | 0 | 96% | 2,43 | 2,45 | 1,65 | 0,98 | 0,58 | 0,97 | 1,50 | 2,02 |
 | poziomka-instruct-2026-09-30-7 (8k/84k) | chat | nie | 3 | **1,57** | 1,28–1,88 | 0 | 93% | 2,33 | 2,23 | 1,77 | 1,35 | 0,38 | 0,97 | 1,48 | 2,05 |
 | poziomka-instruct-2026-12-24-experimental-OPRD (run15 + OPRD-Bridge 250, 16k/640k) | chat | nie | 3 | **1,56** | 1,52–1,60 | 0 | 97% | 2,40 | 2,67 | 1,23 | 0,71 | 0,97 | 1,13 | 1,27 | 2,05 |
+| poziomka-oprd-link-v02-100 (16k/640k) | chat | nie | 3 | **1,55** | 1,53–1,59 | 0 | 96% | 2,50 | 2,53 | 1,22 | 0,94 | 0,27 | 0,92 | 1,55 | 2,43 |
 | poziomka-instruct-2026-09-30-5 (8k/84k) | chat | nie | 3 | **1,54** | 1,49–1,61 | 0 | 94% | 2,15 | 2,27 | 1,25 | 1,46 | 0,58 | 1,23 | 1,40 | 1,95 |
 | poziomka kd run17/iter_0000788 (destylacja RKL k10 z Bielik-v3-Instruct, v8, t0,8) | chat | nie | 3 | **1,54** | 1,48–1,59 | 1 | 96% | 2,18 | 2,36 | 1,63 | 0,66 | 0,20 | 0,72 | 1,72 | 2,87 |
 | poziomka-instruct-2026-09-30-7 (16k/640k, sampler ucznia) | chat | nie | 3 | **1,54** | 1,38–1,62 | 1 | 95% | 2,88 | 1,98 | 1,20 | 1,02 | 0,37 | 0,75 | 1,52 | 2,58 |
@@ -465,6 +469,27 @@ i 2,03 u run15). Rozrzut przebiegów jest większy niż zwykle (1,89–2,28).
 równy Final (2,13 wobec 2,12) przy połowie rozrzutu, tura 2 lepsza niż w Final
 (1,80 wobec 1,69), ale nadal poniżej run15 (2,03). Najwyższa w serii
 humanistyka (3,53), najniższa po naprawie matematyka (0,81).
+
+**Seria link / PowerOPD (2026-12-25/26), uzupełnienie.** Wszystkie modele
+mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
+(2,25).
+
+- **`poziomka-run15-poweropd-a10`** (`runs/run15-poweropd-a10-90steps-20261225-202331/step_00090`)
+  to run15 po 90 krokach PowerOPD a10 bez OPRD i bez link: 2,27, tyle co
+  OPRD-PowerOPD (2,26). Cały efekt serii OPRD/link + PowerOPD daje więc sam
+  PowerOPD; wcześniejsze etapy niczego nie dokładają. Tura 1 rośnie (2,64),
+  tura 2 spada (1,89 wobec 2,03).
+- **`poziomka-oprd-link-v02-100`** i **`poziomka-oprd-link-nopca-100`**
+  (`runs/link-v02-100steps-…`, `runs/link-nopca-100steps-…`, po 100 kroków):
+  1,55 i 1,64, czyli poziom OPRD-250 przed naprawą. nopca zyskuje nad v02
+  tylko w turze 2 (1,53 wobec 1,35).
+- **`poziomka-oprd-link-v03-sft20k`** (`runs/wc1000-sft-pp8-train-20261226-152831/step_00313`)
+  to SFT na 20 tys. przykładów (313 kroków) z checkpointu
+  `white-power-1000steps/step_01000` (v03-1000). Ten checkpoint był zapadnięty:
+  przy greedy generował same `\n`, a przy próbkowaniu ciągi „ i U+2000 z
+  U+FFFD; nie był mierzony. Po SFT: 2,47, najlepsza Poziomka na tablicy, jedyna
+  w serii z poprawą obu tur (T1 2,66, T2 2,28). Brak kontroli: nie wiadomo, ile
+  daje sam SFT 20k na czystym run15.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),

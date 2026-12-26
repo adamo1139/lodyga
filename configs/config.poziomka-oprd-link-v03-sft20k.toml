@@ -1,0 +1,30 @@
+# Poziomka oprd link v03 po SFT (20k przykladow, 313 krokow, pp8).
+# Start: white-power-1000steps/step_01000 (v03-1000), ktory sie zapadl
+# (greedy: same "\n", przy probkowaniu ciagi „ i U+2000). SFT go odbudowal.
+# Wariant nothink (model instruct).
+#   serwer: sglang, 1 GPU, max-running-requests 80, lokalnie
+#   /media/nvme_2tb/maked/poziomka_link/runs/wc1000-sft-pp8-train-20261226-152831/step_00313
+#
+# Sonda: 0% smieci, 0 pustych tur w nothink, zapetlone 0/16 przy t0,3
+# i 1/16 przy t0,8.
+# Sampler KLASYCZNY dla Poziomki (t0,6), ten sam co run15, OPRD, PowerOPD i link.
+[model]
+id = "poziomka_oprd_link_v03_sft20k"
+
+[chat_template]
+enable_thinking = false
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "poziomka-oprd-link-v03-sft20k"
+mode = "chat"
+concurrency = 80
+timeout = 600
+
+[generation]
+max_tokens = 7800
+temperature = 0.6
+top_p = 0.9
+min_p = 0.05
+frequency_penalty = 0.15
+stop = ["<|im_end|>"]
