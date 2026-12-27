@@ -44,14 +44,17 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | bielik-1.5b-nauka-lotnictwa-1-pilot | chat | tak | 3 | **2,77** | 2,71–2,87 | 38 | 87% | 2,78 | 3,29 | 2,13 | 4,05 | 1,38 | 3,17 | 2,30 | 3,13 |
 | poziomka-oprd-link-v03-sft20k (v03-1000 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,47** | 2,39–2,52 | 0 | 94% | 3,67 | 3,62 | 2,00 | 1,62 | 1,15 | 1,28 | 2,90 | 3,57 |
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
+| poziomka-oprd-link-v04-var-50 (16k/640k) | chat | nie | 3 | **2,36** | 2,30–2,42 | 0 | 94% | 3,38 | 4,08 | 1,78 | 1,37 | 1,12 | 1,43 | 2,30 | 3,42 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k) | chat | nie | 3 | **2,30** | 2,21–2,44 | 0 | 91% | 3,22 | 3,82 | 2,20 | 1,50 | 1,08 | 0,92 | 2,50 | 3,12 |
 | poziomka-run15-poweropd-a10 (run15 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,27** | 2,24–2,29 | 0 | 96% | 3,13 | 4,20 | 1,92 | 1,17 | 0,82 | 1,15 | 2,53 | 3,15 |
 | poziomka-oprd-link-v04-100 (16k/640k) | chat | nie | 3 | **2,27** | 2,00–2,42 | 0 | 91% | 3,38 | 3,92 | 1,73 | 1,33 | 0,63 | 1,25 | 2,46 | 3,47 |
+| poziomka-oprd-link-v04-corr-50 (16k/640k) | chat | nie | 3 | **2,27** | 2,25–2,30 | 0 | 92% | 3,13 | 3,80 | 1,90 | 1,13 | 0,88 | 1,60 | 2,42 | 3,33 |
 | poziomka sft run24/iter_0001717 (v8 + jakość50, gbs16, 16k/640k, t0,8) | chat | nie | 3 | **2,26** | 2,14–2,37 | 0 | 89% | 3,40 | 3,30 | 1,97 | 2,00 | 0,78 | 1,20 | 2,30 | 3,12 |
 | poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
 | poziomka sft run25/iter_0006865 (v8 + jakość50, gbs4, 16k/640k) | chat | nie | 3 | **2,25** | 2,21–2,28 | 0 | 88% | 3,21 | 3,69 | 2,42 | 1,46 | 0,85 | 0,94 | 2,38 | 3,03 |
 | poziomka sft run23/iter_0003433 (v8 + jakość50, gbs8, 16k/640k) | chat | nie | 3 | **2,23** | 2,11–2,29 | 0 | 92% | 3,12 | 3,42 | 2,32 | 1,40 | 0,78 | 0,87 | 2,65 | 3,22 |
+| poziomka-oprd-link-v04-cov-50 (16k/640k) | chat | nie | 3 | **2,17** | 2,12–2,25 | 0 | 96% | 3,38 | 3,73 | 1,50 | 1,23 | 0,65 | 1,33 | 2,18 | 3,33 |
 | poziomka sft run11/iter_0002756 (v6, gbs16, 16k/640k) | chat | nie | 3 | **2,15** | 2,12–2,16 | 0 | 88% | 3,05 | 3,14 | 2,38 | 1,85 | 0,85 | 0,95 | 1,87 | 3,12 |
 | poziomka sft run26/iter_0013729 (v8 + jakość50, gbs2, 16k/640k) | chat | nie | 3 | **2,15** | 2,14–2,17 | 0 | 90% | 2,95 | 3,50 | 2,13 | 1,38 | 0,95 | 1,00 | 2,22 | 3,07 |
 | Slayer1B-1.09-Instruct-26.11 | chat | brak | 3 | **2,14** | 2,13–2,15 | 0 | 92% | 3,30 | 3,22 | 2,03 | 1,03 | 0,32 | 0,83 | 2,77 | 3,63 |
@@ -72,6 +75,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-10-07-sce (v13, 16k/640k) | chat | nie | 3 | **1,95** | 1,79–2,15 | 0 | 96% | 3,08 | 3,29 | 1,78 | 0,99 | 0,37 | 1,12 | 2,32 | 2,65 |
 | poziomka sft run22/iter_0004094 (jakość50, start z bazy, gbs16, 16k/640k) | chat | nie | 3 | **1,89** | 1,82–2,01 | 0 | 96% | 2,68 | 3,85 | 1,73 | 1,28 | 0,32 | 0,67 | 1,90 | 2,62 |
 | poziomka-oprd-link-v04-equal-250 (16k/640k) | chat | nie | 3 | **1,89** | 1,87–1,91 | 0 | 94% | 2,88 | 2,87 | 2,00 | 1,32 | 0,83 | 0,95 | 2,00 | 2,23 |
+| poziomka-oprd-link-v04-balance-100 (16k/640k) | chat | nie | 3 | **1,85** | 1,79–1,89 | 0 | 93% | 2,97 | 3,17 | 1,65 | 1,14 | 0,55 | 0,98 | 1,73 | 2,57 |
 | poziomka sft run13/iter_0001350 (uczeń lotnictwa, 6k, gbs64) | chat | nie | 3 | **1,82** | 1,64–2,03 | 0 | 95% | 2,87 | 2,78 | 1,33 | 0,84 | 0,68 | 0,93 | 2,12 | 2,93 |
 | poziomka sft run5/iter_0000212 (16k/640k) | chat | nie | 3 | **1,73** | 1,65–1,89 | 0 | 97% | 2,92 | 2,66 | 1,93 | 0,63 | 0,23 | 0,98 | 1,92 | 2,60 |
 | poziomka-instruct-2026-09-30-7 (16k/640k, t0,6 min_p) | chat | nie | 3 | **1,66** | 1,56–1,78 | 0 | 94% | 2,85 | 2,72 | 1,43 | 0,89 | 0,25 | 0,97 | 1,72 | 2,38 |
@@ -500,8 +504,15 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
 - **`poziomka-oprd-link-v04-equal-250`** (`runs/link-v04-balance250-equal-20261226-223628/step_00250`):
   1,89 przy bardzo małym rozrzucie (1,87–1,91), czyli −0,38 wobec v04-100.
   Traci w kategoriach tekstowych (humanistyka −1,24, role −1,05), rozumowanie
-  i kod lekko rosną. Nie rozdzielono, czy to skutek 250 zamiast 100 kroków,
-  czy wariantu balance equal.
+  i kod lekko rosną. Krok 100 tego samego treningu
+  (**`poziomka-oprd-link-v04-balance-100`**, katalog `link-v04-balance200-20261226-193839/step_00100`)
+  ma 1,85, więc spadek wobec v04-100 to skutek wariantu balance, nie dalszych
+  kroków; między krokiem 100 a 250 wynik ogólny prawie stoi (+0,04).
+- **`poziomka-oprd-link-v04-{corr,var,cov}-50`** (`runs/link-v04-<wariant>-sft50-*/step_00050`):
+  trzy warianty po 50 krokach, mierzone równolegle na osobnych kartach.
+  var 2,36 (jedyny z wyraźną poprawą tury 2: 2,15 wobec 2,03 u run15; kod
+  1,12, najwięcej w serii link), corr 2,27 (najlepsza tura 1, 2,59), cov 2,17
+  (jedyny ze stratą w turze 1). Wszystkie wyraźnie powyżej balance.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
