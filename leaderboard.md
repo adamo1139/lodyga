@@ -53,7 +53,9 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
 | poziomka sft run25/iter_0006865 (v8 + jakość50, gbs4, 16k/640k) | chat | nie | 3 | **2,25** | 2,21–2,28 | 0 | 88% | 3,21 | 3,69 | 2,42 | 1,46 | 0,85 | 0,94 | 2,38 | 3,03 |
+| poziomka-oprd-link-v04-var-1000 (16k/640k) | chat | nie | 3 | **2,24** | 2,09–2,40 | 0 | 90% | 3,25 | 3,57 | 2,00 | 1,68 | 0,62 | 0,90 | 2,65 | 3,27 |
 | poziomka sft run23/iter_0003433 (v8 + jakość50, gbs8, 16k/640k) | chat | nie | 3 | **2,23** | 2,11–2,29 | 0 | 92% | 3,12 | 3,42 | 2,32 | 1,40 | 0,78 | 0,87 | 2,65 | 3,22 |
+| poziomka-oprd-link-v04-var-500 (16k/640k) | chat | nie | 3 | **2,21** | 2,09–2,29 | 1 | 88% | 3,27 | 3,57 | 2,00 | 1,48 | 0,65 | 0,88 | 2,71 | 3,17 |
 | poziomka-oprd-link-v04-cov-50 (16k/640k) | chat | nie | 3 | **2,17** | 2,12–2,25 | 0 | 96% | 3,38 | 3,73 | 1,50 | 1,23 | 0,65 | 1,33 | 2,18 | 3,33 |
 | poziomka sft run11/iter_0002756 (v6, gbs16, 16k/640k) | chat | nie | 3 | **2,15** | 2,12–2,16 | 0 | 88% | 3,05 | 3,14 | 2,38 | 1,85 | 0,85 | 0,95 | 1,87 | 3,12 |
 | poziomka sft run26/iter_0013729 (v8 + jakość50, gbs2, 16k/640k) | chat | nie | 3 | **2,15** | 2,14–2,17 | 0 | 90% | 2,95 | 3,50 | 2,13 | 1,38 | 0,95 | 1,00 | 2,22 | 3,07 |
@@ -513,6 +515,11 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   var 2,36 (jedyny z wyraźną poprawą tury 2: 2,15 wobec 2,03 u run15; kod
   1,12, najwięcej w serii link), corr 2,27 (najlepsza tura 1, 2,59), cov 2,17
   (jedyny ze stratą w turze 1). Wszystkie wyraźnie powyżej balance.
+- **`poziomka-oprd-link-v04-var-500`** i **`-var-1000`** (`runs/link-v04-var-sft1000-20261227-024654/step_00500`, `step_01000`):
+  dłuższy trening wariantu var, 2,21 i 2,24, czyli powrót do poziomu run15.
+  Znikają zyski var-50 (kod 1,12 → 0,62–0,65, ekstrakcja 1,43 → 0,88–0,90,
+  tura 2 2,15 → 1,95–2,01), rosną nauki ścisłe i matematyka; polszczyzna
+  spada do 88–90%. Najlepszy punkt var to krótki trening (~50 kroków).
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
