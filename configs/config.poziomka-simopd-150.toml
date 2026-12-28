@@ -1,0 +1,27 @@
+# Poziomka simOPD (d26), 150 krokow. Wariant nothink (model instruct).
+#   serwer: sglang, 1 GPU, max-running-requests 80, lokalnie
+#   /media/nvme_2tb/maked/poziomka_simopd/runs/d26-train-20261227-164441/step_00150
+#
+# Sonda: 0% smieci, 0 pustych i 0 urwanych tur w nothink, zapetlone 4/16
+# przy t0,3 i 1/16 przy t0,8; srednia dlugosc przy t0,8 wysoka (3691 znakow).
+# Sampler KLASYCZNY dla Poziomki (t0,6), ten sam co run15, OPRD, PowerOPD i link.
+[model]
+id = "poziomka_simopd_150"
+
+[chat_template]
+enable_thinking = false
+
+[api]
+base_url = "http://192.168.1.26:2300/v1"
+model = "poziomka-simopd-150"
+mode = "chat"
+concurrency = 80
+timeout = 600
+
+[generation]
+max_tokens = 7800
+temperature = 0.6
+top_p = 0.9
+min_p = 0.05
+frequency_penalty = 0.15
+stop = ["<|im_end|>"]

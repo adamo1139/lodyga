@@ -42,6 +42,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | bielik-pl-minitron-7b-nauka-lotnictwa-2 (fp0,05 rep1,01) | chat | tak | 1 | **3,50** | — | 30 | 76% | 3,30 | 4,20 | 3,75 | 4,74 | 1,15 | 5,20 | 3,26 | 2,45 |
 | Qra-13B-chat | chat | brak | 3 | **3,30** | 3,12–3,40 | 0 | 90% | 3,90 | 4,03 | 3,87 | 2,05 | 1,53 | 3,32 | 3,57 | 4,12 |
 | bielik-1.5b-nauka-lotnictwa-1-pilot | chat | tak | 3 | **2,77** | 2,71–2,87 | 38 | 87% | 2,78 | 3,29 | 2,13 | 4,05 | 1,38 | 3,17 | 2,30 | 3,13 |
+| poziomka-simopd-150-sft20k (simOPD-150 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,50** | 2,44–2,58 | 0 | 91% | 3,48 | 4,12 | 1,92 | 1,39 | 0,97 | 1,15 | 2,85 | 4,07 |
 | poziomka-oprd-link-v03-sft20k (v03-1000 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,47** | 2,39–2,52 | 0 | 94% | 3,67 | 3,62 | 2,00 | 1,62 | 1,15 | 1,28 | 2,90 | 3,57 |
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
 | poziomka-oprd-link-v04-var-50 (16k/640k) | chat | nie | 3 | **2,36** | 2,30–2,42 | 0 | 94% | 3,38 | 4,08 | 1,78 | 1,37 | 1,12 | 1,43 | 2,30 | 3,42 |
@@ -55,6 +56,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka sft run25/iter_0006865 (v8 + jakość50, gbs4, 16k/640k) | chat | nie | 3 | **2,25** | 2,21–2,28 | 0 | 88% | 3,21 | 3,69 | 2,42 | 1,46 | 0,85 | 0,94 | 2,38 | 3,03 |
 | poziomka-oprd-link-v04-var-1000 (16k/640k) | chat | nie | 3 | **2,24** | 2,09–2,40 | 0 | 90% | 3,25 | 3,57 | 2,00 | 1,68 | 0,62 | 0,90 | 2,65 | 3,27 |
 | poziomka sft run23/iter_0003433 (v8 + jakość50, gbs8, 16k/640k) | chat | nie | 3 | **2,23** | 2,11–2,29 | 0 | 92% | 3,12 | 3,42 | 2,32 | 1,40 | 0,78 | 0,87 | 2,65 | 3,22 |
+| poziomka-link-v05-cov-200 (16k/640k) | chat | nie | 3 | **2,22** | 2,08–2,31 | 0 | 92% | 3,50 | 3,52 | 1,98 | 1,49 | 1,02 | 0,73 | 2,28 | 3,17 |
 | poziomka-oprd-link-v04-var-500 (16k/640k) | chat | nie | 3 | **2,21** | 2,09–2,29 | 1 | 88% | 3,27 | 3,57 | 2,00 | 1,48 | 0,65 | 0,88 | 2,71 | 3,17 |
 | poziomka-oprd-link-v04-cov-50 (16k/640k) | chat | nie | 3 | **2,17** | 2,12–2,25 | 0 | 96% | 3,38 | 3,73 | 1,50 | 1,23 | 0,65 | 1,33 | 2,18 | 3,33 |
 | poziomka sft run11/iter_0002756 (v6, gbs16, 16k/640k) | chat | nie | 3 | **2,15** | 2,12–2,16 | 0 | 88% | 3,05 | 3,14 | 2,38 | 1,85 | 0,85 | 0,95 | 1,87 | 3,12 |
@@ -70,7 +72,11 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka kd run18/iter_0000197 (destylacja RKL k10 + CEEOS z Bielik-v3-Instruct, v8, t0,8, concurrency 8) | chat | nie | 3 | **2,09** | 2,03–2,22 | 4 | 96% | 3,08 | 3,40 | 1,80 | 0,95 | 0,53 | 1,30 | 2,40 | 3,20 |
 | poziomka sft run10/iter_0001525 (v4, gbs16, 16k/640k) | chat | nie | 3 | **2,05** | 2,03–2,07 | 0 | 91% | 3,15 | 2,85 | 1,90 | 1,82 | 0,64 | 0,98 | 1,93 | 3,10 |
 | poziomka sft run27/iter_0027458 (v8 + jakość50, gbs1, 16k/640k) | chat | nie | 3 | **2,05** | 1,92–2,27 | 0 | 92% | 3,28 | 3,30 | 2,40 | 1,36 | 0,96 | 0,60 | 2,12 | 2,33 |
+| poziomka-link-v05-spectrum-200 (16k/640k) | chat | nie | 3 | **2,05** | 1,95–2,12 | 0 | 90% | 3,07 | 3,48 | 1,87 | 1,52 | 0,50 | 0,87 | 1,97 | 3,13 |
+| poziomka-link-v05-bw-200 (16k/640k) | chat | nie | 3 | **2,04** | 1,98–2,08 | 0 | 91% | 3,25 | 3,65 | 1,38 | 1,47 | 0,70 | 0,82 | 1,87 | 3,15 |
+| poziomka-link-v05-var-200 (16k/640k) | chat | nie | 3 | **2,04** | 1,97–2,14 | 0 | 91% | 3,15 | 3,90 | 2,02 | 1,44 | 0,33 | 0,58 | 1,88 | 3,05 |
 | poziomka-instruct-2026-10-10-stock (16k/640k) | chat | nie | 3 | **2,03** | 1,94–2,15 | 0 | 94% | 3,22 | 2,82 | 1,73 | 1,18 | 0,55 | 1,13 | 2,45 | 3,18 |
+| poziomka-link-v05-corr-200 (16k/640k) | chat | nie | 3 | **2,01** | 1,98–2,07 | 0 | 91% | 2,93 | 3,20 | 2,25 | 1,15 | 0,57 | 0,88 | 2,08 | 3,03 |
 | poziomka-instruct-2026-10-13-fusion (16k/640k) | chat | nie | 3 | **2,00** | 1,92–2,08 | 0 | 96% | 3,23 | 3,27 | 1,72 | 1,08 | 0,30 | 1,13 | 2,36 | 2,85 |
 | poziomka sft run7/iter_0000846 (v13, gbs16, 16k/640k) | chat | nie | 3 | **1,99** | 1,91–2,13 | 0 | 93% | 3,08 | 3,04 | 1,77 | 1,11 | 0,23 | 1,02 | 2,32 | 3,30 |
 | poziomka kd run16/iter_0005214 (destylacja RKL k10, v8, gbs16, 16k/640k) | chat | nie | 3 | **1,95** | 1,87–2,02 | 0 | 96% | 2,73 | 3,73 | 1,68 | 0,85 | 0,93 | 0,67 | 2,38 | 2,60 |
@@ -119,6 +125,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-09-30-6 (8k/84k) | chat | tak | 3 | **1,21** | 1,11–1,29 | 47 | 80% | 2,32 | 1,90 | 0,75 | 1,22 | 0,28 | 0,75 | 1,23 | 1,25 |
 | poziomka-instruct-2026-09-30-7 (8k/84k, t0,8) | chat | tak | 3 | **1,20** | 1,11–1,28 | 30 | 88% | 2,72 | 1,80 | 1,15 | 0,85 | 0,12 | 0,65 | 0,83 | 1,47 |
 | poziomka-instruct-2026-09-30-7 (16k/640k, t0,6 min_p) | chat | tak | 3 | **1,20** | 1,16–1,22 | 32 | 87% | 2,55 | 1,78 | 0,82 | 0,85 | 0,40 | 0,70 | 1,13 | 1,32 |
+| poziomka-simopd-150 (16k/640k) | chat | nie | 3 | **1,19** | 1,00–1,40 | 0 | 91% | 1,63 | 1,47 | 1,23 | 1,50 | 0,30 | 0,95 | 0,92 | 1,55 |
 | poziomka-instruct-2026-09-30-6 (8k/84k, t0,8) | chat | tak | 3 | **1,18** | 1,10–1,25 | 27 | 88% | 2,63 | 1,94 | 0,55 | 1,00 | 0,15 | 0,78 | 0,75 | 1,65 |
 | poziomka sft 2026-09-24/iter_0000498 (8k/84k) | chat | tak | 3 | **1,17** | 1,08–1,25 | 42 | 85% | 2,38 | 1,85 | 0,67 | 1,15 | 0,19 | 0,70 | 0,97 | 1,43 |
 | cpral/poziomka-instruct-2026-10-10 (8k/84k, t0,3 fp0,05) | chat | tak | 1 | **1,15** | — | 37 | 71% | 2,30 | 1,10 | 1,15 | 1,26 | 0,55 | 0,55 | 1,15 | 1,15 |
@@ -520,6 +527,20 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   Znikają zyski var-50 (kod 1,12 → 0,62–0,65, ekstrakcja 1,43 → 0,88–0,90,
   tura 2 2,15 → 1,95–2,01), rosną nauki ścisłe i matematyka; polszczyzna
   spada do 88–90%. Najlepszy punkt var to krótki trening (~50 kroków).
+- **`poziomka-simopd-150`** (`poziomka_simopd/runs/d26-train-20261227-164441/step_00150`):
+  1,19. simOPD psuje model jak OPRD-250 i link-256d-50 przed naprawą: 9–14
+  zapętlonych tur na przebieg, odpowiedzi omijają zadanie, najmocniej tracą
+  kategorie tekstowe.
+- **`poziomka-simopd-150-sft20k`** (`runs/simopd150-sft-pp8-train-20261227-223200/step_00313`):
+  to samo SFT 20k co v03-sft20k, ze startu simOPD-150. 2,50, najlepsza
+  Poziomka na tablicy (humanistyka 4,07, role 4,12). Z zapadniętego v03-1000
+  to samo SFT dało 2,47, więc wynik ok. 2,5 wyznacza SFT 20k prawie niezależnie
+  od punktu startu. Kontroli na czystym run15 wciąż brak.
+- **`poziomka-link-v05-{spectrum,corr,cov,bw,var}-200`** (`serve_v05.sh`,
+  po 200 kroków): cov 2,22, reszta 2,01–2,05 (nierozróżnialne). Wszystkie
+  poniżej v04 po 50 krokach i tracą w turze 2 (1,69–1,97). Ranking odwrócony
+  wobec v04 (tam var najlepszy, cov najsłabszy). Nie rozdzielono wpływu
+  wersji v05 od liczby kroków.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
