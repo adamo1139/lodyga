@@ -42,6 +42,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | bielik-pl-minitron-7b-nauka-lotnictwa-2 (fp0,05 rep1,01) | chat | tak | 1 | **3,50** | — | 30 | 76% | 3,30 | 4,20 | 3,75 | 4,74 | 1,15 | 5,20 | 3,26 | 2,45 |
 | Qra-13B-chat | chat | brak | 3 | **3,30** | 3,12–3,40 | 0 | 90% | 3,90 | 4,03 | 3,87 | 2,05 | 1,53 | 3,32 | 3,57 | 4,12 |
 | bielik-1.5b-nauka-lotnictwa-1-pilot | chat | tak | 3 | **2,77** | 2,71–2,87 | 38 | 87% | 2,78 | 3,29 | 2,13 | 4,05 | 1,38 | 3,17 | 2,30 | 3,13 |
+| poziomka-run15-sft20k (run15 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,58** | 2,43–2,75 | 0 | 91% | 3,20 | 3,85 | 2,18 | 1,54 | 1,60 | 1,27 | 3,13 | 3,82 |
 | poziomka-simopd-150-sft20k (simOPD-150 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,50** | 2,44–2,58 | 0 | 91% | 3,48 | 4,12 | 1,92 | 1,39 | 0,97 | 1,15 | 2,85 | 4,07 |
 | poziomka-oprd-link-v03-sft20k (v03-1000 + SFT 20k, 313 kroków, 16k/640k) | chat | nie | 3 | **2,47** | 2,39–2,52 | 0 | 94% | 3,67 | 3,62 | 2,00 | 1,62 | 1,15 | 1,28 | 2,90 | 3,57 |
 | cpral/Poziomka-Instruct-2026-10-20 (16k/640k) | chat | nie | 3 | **2,36** | 2,32–2,39 | 0 | 96% | 3,15 | 4,25 | 1,85 | 1,29 | 0,95 | 0,75 | 3,03 | 3,52 |
@@ -536,7 +537,7 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   to samo SFT 20k co v03-sft20k, ze startu simOPD-150. 2,50, najlepsza
   Poziomka na tablicy (humanistyka 4,07, role 4,12). Z zapadniętego v03-1000
   to samo SFT dało 2,47, więc wynik ok. 2,5 wyznacza SFT 20k prawie niezależnie
-  od punktu startu. Kontroli na czystym run15 wciąż brak.
+  od punktu startu. Kontrola na czystym run15 — patrz `poziomka-run15-sft20k`.
 - **`poziomka-link-v05-{spectrum,corr,cov,bw,var}-200`** (`serve_v05.sh`,
   po 200 kroków): cov 2,22, reszta 2,01–2,05 (nierozróżnialne). Wszystkie
   poniżej v04 po 50 krokach i tracą w turze 2 (1,69–1,97). Ranking odwrócony
@@ -546,6 +547,13 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   2,25, cov nie traci na dłuższym treningu jak var (50 → 200 → 400 kroków:
   2,17 → 2,22 → 2,25), ale tylko wraca do run15. Tury się rozjeżdżają: tura 1
   rośnie do 2,67, tura 2 spada do 1,84.
+- **`poziomka-run15-sft20k`** (`runs/run15-sft-pp8-train-20261228-185015/step_00313`):
+  KONTROLA — to samo SFT 20k na czystym run15 daje 2,58 (2,43–2,75), najlepsza
+  Poziomka na tablicy, co najmniej tyle co łańcuchy v03-1000 + SFT (2,47)
+  i simOPD-150 + SFT (2,50). Cały zysk serii daje więc SFT 20k; etapy OPRD,
+  link, PowerOPD i simOPD przed nim są zbędne. Tura 2 we wszystkich trzech
+  wariantach SFT taka sama (2,27–2,28); czysty start ma najlepszą turę 1
+  (2,87), kod (1,60) i nauki ścisłe (3,13).
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
