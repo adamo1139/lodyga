@@ -54,6 +54,7 @@ rubryka, inne prompty. Porównuj tylko wiersze z tej tabeli między sobą.
 | poziomka-instruct-2026-12-24-experimental-OPRD-PowerOPD-a10 (OPRD-250 + PowerOPD 90, 16k/640k) | chat | nie | 3 | **2,26** | 2,18–2,32 | 0 | 97% | 3,33 | 4,33 | 1,65 | 1,43 | 0,42 | 1,17 | 2,56 | 3,22 |
 | poziomka sft run15/iter_0005214 (v8, gbs16, 16k/640k) | chat | nie | 3 | **2,25** | 2,16–2,31 | 0 | 94% | 3,12 | 3,52 | 2,05 | 1,72 | 0,95 | 0,93 | 2,50 | 3,20 |
 | poziomka sft run25/iter_0006865 (v8 + jakość50, gbs4, 16k/640k) | chat | nie | 3 | **2,25** | 2,21–2,28 | 0 | 88% | 3,21 | 3,69 | 2,42 | 1,46 | 0,85 | 0,94 | 2,38 | 3,03 |
+| poziomka-link-v05-cov-400 (16k/640k) | chat | nie | 3 | **2,25** | 2,22–2,27 | 0 | 92% | 3,25 | 3,50 | 2,15 | 1,66 | 0,97 | 0,88 | 2,38 | 3,22 |
 | poziomka-oprd-link-v04-var-1000 (16k/640k) | chat | nie | 3 | **2,24** | 2,09–2,40 | 0 | 90% | 3,25 | 3,57 | 2,00 | 1,68 | 0,62 | 0,90 | 2,65 | 3,27 |
 | poziomka sft run23/iter_0003433 (v8 + jakość50, gbs8, 16k/640k) | chat | nie | 3 | **2,23** | 2,11–2,29 | 0 | 92% | 3,12 | 3,42 | 2,32 | 1,40 | 0,78 | 0,87 | 2,65 | 3,22 |
 | poziomka-link-v05-cov-200 (16k/640k) | chat | nie | 3 | **2,22** | 2,08–2,31 | 0 | 92% | 3,50 | 3,52 | 1,98 | 1,49 | 1,02 | 0,73 | 2,28 | 3,17 |
@@ -541,6 +542,10 @@ mierzone klasycznym samplerem Poziomki (t0,6), punktem odniesienia jest run15
   poniżej v04 po 50 krokach i tracą w turze 2 (1,69–1,97). Ranking odwrócony
   wobec v04 (tam var najlepszy, cov najsłabszy). Nie rozdzielono wpływu
   wersji v05 od liczby kroków.
+- **`poziomka-link-v05-cov-400`** (`runs/link-v05-cov-400-20261228-154824/step_00400`):
+  2,25, cov nie traci na dłuższym treningu jak var (50 → 200 → 400 kroków:
+  2,17 → 2,22 → 2,25), ale tylko wraca do run15. Tury się rozjeżdżają: tura 1
+  rośnie do 2,67, tura 2 spada do 1,84.
 
 Serie Poziomki nazwane są datą publikacji repozytorium:
 `sft 2026-09-14` to [`cpral/poziomka_sft_2026_09_14_hf`](https://huggingface.co/cpral/poziomka_sft_2026_09_14_hf),
